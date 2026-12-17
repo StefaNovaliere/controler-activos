@@ -12602,3 +12602,10 @@ timestamp,asset_id,provider,price,currency
 2026-12-17T02:09:03Z,mcat,coingecko,0.413671,usd
 2026-12-17T02:09:03Z,ai2,coingecko,0.02583001,usd
 2026-12-17T02:09:03Z,trump,coingecko,0.00000376,usd
+2026-12-17T08:20:10Z,xrp,coingecko,0.756987,usd
+2026-12-17T08:20:18Z,btc,coingecko,45138,usd
+2026-12-17T08:20:10Z,doge,coingecko,0.04580463,usd
+2026-12-09T13:33:53Z,marscoin,coingecko,0.04901266,usd
+2026-12-17T08:20:28Z,mcat,coingecko,0.416304,usd
+2026-12-17T08:20:28Z,ai2,coingecko,0.02608824,usd
+2026-12-17T08:20:18Z,trump,coingecko,0.00000376,usd
